@@ -15,7 +15,9 @@
 
 ✅ Status: 100% funcional
 
-<img width="500" height="515" alt="image" src="https://github.com/user-attachments/assets/61f49dfc-dd61-480f-938b-1931cfa682a1" />
+
+https://github.com/user-attachments/assets/b567fe57-6ee6-47b4-94eb-75bff50059e9
+
 
 # ⚠️ Aviso Importante
 Qualquer uso indevido, ilegal ou fora dos termos de serviço das plataformas é de total responsabilidade do usuário.
